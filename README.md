@@ -1,6 +1,6 @@
-<img width="2160" height="636" alt="profile-banner" src="https://github.com/user-attachments/assets/0783ea31-ba65-4bae-85b0-343600b84f0b" />
+<!-- <img width="2160" height="636" alt="profile-banner" src="https://github.com/user-attachments/assets/0783ea31-ba65-4bae-85b0-343600b84f0b" /> -->
 <p align="center">
-  <img src="./profile.png" width="100%" alt="Muhammad Dilshair Zafar — AI/ML Engineer | Python Developer" />
+  <img src="./profile-banner.png" width="100%" alt="Muhammad Dilshair Zafar — AI/ML Engineer | Python Developer" />
 </p>
 
 <p align="center">
