@@ -1,36 +1,36 @@
-<h1 align="center">Hi, I’m Muhammad Dilshair Zafar 👋</h1><p align="center">
-  <strong>Python Backend Developer</strong> · REST APIs · Real-time applications
-</p><p align="center">
-  <a href="https://muhammad-dilshair-zafar-dev.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/muhammad-dilshair-zafar/">LinkedIn</a> ·
-  <a href="mailto:mdilrubazafar92@gmail.com">mdilrubazafar92@gmail.com</a>
-</p>I started out building web apps with the MERN stack. These days, I spend most of my time building APIs with Django REST Framework and FastAPI.
-
-I like working through the details behind everyday features. For example, when someone forwards a file in a chat, how do you let them delete the forwarded message without losing the original or storing the file twice?
-What I’ve been building
-- Real-time messaging — I used Django Channels, WebSockets, and Redis for live chat and typing indicators. Forwarded messages share the original attachment while keeping their own message records.
-- PollPoint — I’ve worked on voting APIs and rules that control when people can see poll results, from live updates to results released after voting closes.
-- Multi-tenant notifications — I’m building a notification service with FastAPI and PostgreSQL. I started with company registration, user accounts, and memberships.
-What I’m learning
-I’m exploring retrieval-augmented generation (RAG) and the Model Context Protocol (MCP). One question I’m working through is how an AI assistant can answer questions from company documents while respecting each user’s access permissions.
-Languages and tools
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="36" alt="Django" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="36" alt="FastAPI" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="36" alt="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="36" alt="Redis" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="36" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="36" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" alt="Git" />
-</p>Area	Technologies
-Python backend	Django, Django REST Framework, FastAPI, SQLAlchemy
-Data and messaging	PostgreSQL, Redis, Django Channels, WebSockets, Celery
-JavaScript stack	MongoDB, Express, React, Node.js, Next.js
-Development tools	Git, Postman, Linux, PyCharm, VS Code
-GitHub activity
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mdilshair56&amp;locale=en&amp;mode=daily&amp;theme=dark&amp;hide_border=true&amp;border_radius=8" width="520" alt="Contribution streaks for mdilshair56" />
+  <img src="./profile.png" width="100%" alt="Muhammad Dilshair Zafar — AI/ML Engineer | Python Developer" />
 </p><p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mdilshair56&amp;radius=16&amp;theme=dracula&amp;area=true&amp;hide_border=true" width="100%" alt="Daily GitHub contributions for mdilshair56" />
+  <a href="https://muhammad-dilshair-zafar-dev.vercel.app/"><strong>Portfolio</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/muhammad-dilshair-zafar/"><strong>LinkedIn</strong></a>
+  &nbsp; · &nbsp;
+  <a href="mailto:mdilrubazafar92@gmail.com"><strong>Email</strong></a>
+</p>I’m Dilshair. I build REST APIs and real-time applications with Python, Django, and FastAPI.
+AI & machine learning
+I’m designing an AI assistant that can tell when to search a document and when to call an API.
+“What’s the API rate limit?”
+Search the documentation for the relevant rule and cite it in the answer.
+
+“How many requests do I have left?”
+Check the signed-in user’s live usage through an authorized API.
+
+I’m learning how to use embeddings and RAG for document search, MCP for tool access, and LLM evaluations to catch unsupported answers.
+Python projects
+Real-time messaging · Django Channels WebSockets Redis
+I built a forwarding feature that lets people delete a forwarded message without affecting the original. Both messages share one stored attachment.
+
+Notification service · FastAPI SQLAlchemy PostgreSQL
+I’m building a multi-tenant service, starting with company registration, user accounts, and memberships.
+
+PollPoint · Django REST Framework Next.js
+I worked on voting APIs that let poll creators decide when voters can see results.
+<details>
+<summary><strong>More tools and GitHub activity</strong></summary>
+I started with the MERN stack (MongoDB, Express, React, and Node.js). I use Git, Linux, and Postman in my day-to-day work.
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mdilshair56&amp;locale=en&amp;mode=daily&amp;theme=dark&amp;hide_border=true&amp;background=0B1D3D&amp;ring=71F4D8&amp;fire=71F4D8&amp;currStreakLabel=A7D9FF" width="500" alt="GitHub contribution streaks for mdilshair56" />
+</p><p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mdilshair56&amp;bg_color=0b1d3d&amp;color=a7d9ff&amp;line=71f4d8&amp;point=f3f8ff&amp;area=true&amp;hide_border=true" width="100%" alt="Daily GitHub contributions for mdilshair56" />
 </p>
+</details>
